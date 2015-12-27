@@ -2,3 +2,5 @@
 ![](wiki/screenshots/main_time_only.png)
 ![](wiki/screenshots/main.png)
 ![](wiki/screenshots/small_image_large_time.png)
+![](wiki/screenshots/vector_outline_orange.png)
+![](wiki/screenshots/vector_outline_white.png)
