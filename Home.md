@@ -1,3 +1,6 @@
+Downloads available from https://github.com/clach04/watchface_storm_trooper/releases
+
+## Screenshots
 
 ![](wiki/screenshots/main_time_only.png)
 ![](wiki/screenshots/main.png)
