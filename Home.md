@@ -5,3 +5,4 @@
 ![](wiki/screenshots/vector_outline_orange.png)
 ![](wiki/screenshots/vector_outline_white.png)
 ![](wiki/screenshots/vector_opaque_black.png)
+![](wiki/screenshots/vector_opaque_black_battery_image.png)
