@@ -9,3 +9,4 @@ Downloads available from https://github.com/clach04/watchface_storm_trooper/rele
 ![](wiki/screenshots/vector_outline_white.png)
 ![](wiki/screenshots/vector_opaque_black.png)
 ![](wiki/screenshots/vector_opaque_black_battery_image.png)
+![](wiki/screenshots/vector_opaque_black_v0.5.png)
